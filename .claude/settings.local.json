@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(npx --no-install tsc --noEmit)",
+      "Bash(PORT=3210 npm run dev)",
+      "Bash(curl -sS -o /dev/null -w \"HTTP %{http_code} — %{size_download} bytes\\\\n\" http://localhost:3210/)",
+      "Bash(curl -sS http://localhost:3210/)",
+      "mcp__Claude_in_Chrome__list_connected_browsers",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(kill %1)",
+      "Bash(pkill -f \"next-server\\\\|next dev\")",
+      "Bash(xargs -r kill)",
+      "Bash(curl -sS -o /dev/null -w \"HTTP %{http_code}\\\\n\" http://localhost:3210/)"
+    ]
+  }
+}
